@@ -1,0 +1,32 @@
+{
+  "name": "@silyze/kb-scanner-html",
+  "version": "1.0.0",
+  "description": "HTML implementation of DocumentScanner<T> for @silyze/kb",
+  "main": "dist/lib/index.js",
+  "types": "dist/lib/index.d.ts",
+  "keywords": [],
+  "author": "Mihail Mojsoski",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "watch": "npx tsc --watch",
+    "build": "npx tsc",
+    "prepare": "npm run build",
+    "version": "git add -A lib",
+    "postversion": "git push && git push --tags",
+    "start": "node dist/example.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@mojsoski/async-stream": "^1.0.0",
+    "@silyze/kb": "^1.0.1",
+    "@silyze/kb-scanner-text": "^1.0.2",
+    "jsdom": "^26.1.0"
+  }
+}
